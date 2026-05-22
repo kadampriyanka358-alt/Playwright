@@ -1,0 +1,2 @@
+//GIThub/GitLab/Bitbucket/SourceForge
+//GitHub is a web-based platform for version control and collaboration that allows developers to host and manage their code repositories. It provides features such as issue tracking, pull requests, and code reviews, making it easier for teams to work together on software projects. GitHub also offers a large community of developers who share their projects and contribute to open-source software. It is widely used in the software development industry for both personal and professional projects.
